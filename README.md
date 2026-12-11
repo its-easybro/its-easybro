@@ -1,103 +1,77 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Albion — Full-Stack Developer" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" /><img src="./assets/banner-light.svg" width="100%" alt="Albion Hakiu, full-stack developer. PERN stack, Software Systems Engineering student at UBT in Ferizaj, Kosovo." /></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/its-easybro">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3200&pause=900&color=E8C27A&center=true&vCenter=true&width=720&lines=Forging+full-stack+web+apps+with+the+PERN+stack;Currently+on+my+main+quest%3A+QiraPro;Learning+something+new+every+day" alt="Typing intro" />
-  </a>
+  <a href="mailto:albionhakiu@gmail.com"><img src="https://img.shields.io/badge/Email-albionhakiu%40gmail.com-FF5A36?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121212" alt="Email: albionhakiu@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/albion-hakiu-4501b1357/"><img src="https://img.shields.io/badge/LinkedIn-Albion_Hakiu-FF5A36?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=121212" alt="LinkedIn: Albion Hakiu" /></a>
+  <img src="https://komarev.com/ghpvc/?username=its-easybro&label=Profile+views&color=ff5a36&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
-  <a href="mailto:albionhakiu@gmail.com"><img src="https://img.shields.io/badge/Email-15112B?style=for-the-badge&logo=gmail&logoColor=E8C27A" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-15112B?style=for-the-badge&logo=linkedin&logoColor=E8C27A" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=its-easybro&label=Travelers+passed+by&color=211A40&style=for-the-badge" alt="Profile views" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg" /><img src="./assets/marquee-light.svg" width="100%" alt="Tech I use: PostgreSQL, Express, React, Node.js, Prisma, Redis, Tailwind, Next.js, Cloudflare, Docker, Expo, TypeScript" /></picture>
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<br/>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-work-dark.svg" /><img src="./assets/h-work-light.svg" width="100%" alt="Selected work" /></picture>
 
 <p align="center">
-  <img src="./assets/character-sheet.svg" width="100%" alt="Character sheet: Albion, full-stack developer. Backend, frontend, databases, real-time, cloud, storytelling." />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/qirapro-dark.svg" /><img src="./assets/qirapro-light.svg" width="100%" alt="QiraPro, my main project as lead developer: a car rental and car sales marketplace for Kosovo, with a React website, an Expo mobile app and an Express, PostgreSQL and Redis backend." /></picture>
+  <br/><sub>Private repository · in active development · code walkthrough on request</sub>
 </p>
 
-### 🗡️ About the adventurer
+<br/>
 
-- 🎓 Computer science student at **UBT, Ferizaj campus**
-- ⚙️ Full-stack developer, mostly **PostgreSQL · Express · React · Node.js**
-- 🏰 Building **QiraPro**, a car rental aggregator for Kosovo, as lead developer
-- 🌱 Currently leveling up: **Redis and real-time systems** (Docker is next)
-- 📖 When I'm not coding, I write fiction
-- 📫 Reach me at **albionhakiu@gmail.com**
-
-<p align="center"><img src="./assets/h-quests.svg" width="100%" alt="Quest Log" /></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-client-dark.svg" /><img src="./assets/h-client-light.svg" width="100%" alt="Client work" /></picture>
 
 <p align="center">
-  <img src="./assets/quest-qirapro.svg" width="100%" alt="QiraPro: car rental aggregator for Kosovo. React, Node.js, Express, PostgreSQL." />
-  <br/><sub>🔒 Private repository · in active development</sub>
+  <a href="https://mobileriaerina.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mobileria-dark.svg" /><img src="./assets/card-mobileria-light.svg" width="49%" alt="Mobileria Erina: furniture factory website, live at mobileriaerina.com. Next.js, TypeScript, Tailwind, Cloudflare." /></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sitefoundation-dark.svg" /><img src="./assets/card-sitefoundation-light.svg" width="49%" alt="site-foundation: my own CMS for local business websites, on Cloudflare Workers, D1 and R2 with Hono and Drizzle." /></picture>
+</p>
+
+<br/>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-team-dark.svg" /><img src="./assets/h-team-light.svg" width="100%" alt="Team projects" /></picture>
+
+<p align="center">
+  <a href="https://github.com/Erik-Jashari/Attendly"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-attendly-dark.svg" /><img src="./assets/card-attendly-light.svg" width="49%" alt="Attendly: QR attendance system for UBT. PERN stack, layered architecture." /></picture></a>
+  <a href="https://sistem-per-menaxhimin-e-turneut-sportiv-3gei-g8zrsjj9x.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tournament-dark.svg" /><img src="./assets/card-tournament-light.svg" width="49%" alt="Tournament Manager: sports tournament platform with live matches over Socket.IO. Opens the live demo." /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Erik-Jashari/School-Managment-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-school-dark.svg" /><img src="./assets/card-school-light.svg" width="49%" alt="School Management: Moodle-style school portal in PHP and MySQL." /></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-beyond-dark.svg" /><img src="./assets/card-beyond-light.svg" width="49%" alt="Beyond code: 3D kitchen renders in Blender for real customers, and fiction writing." /></picture>
+</p>
+<p align="center"><sub>Tournament Manager: <a href="https://sistem-per-menaxhimin-e-turneut-sportiv-3gei-g8zrsjj9x.vercel.app">live demo</a> · <a href="https://github.com/Erik-Jashari/Sistem-per-Menaxhimin-e-Turneut-Sportiv">repository</a></sub></p>
+
+<br/>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-skills-dark.svg" /><img src="./assets/h-skills-light.svg" width="100%" alt="Skills" /></picture>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg" /><img src="./assets/skills-light.svg" width="100%" alt="Skills. Strongest in backend (Node.js, Express, Prisma), databases (PostgreSQL) and frontend (React, Tailwind). Also TypeScript, Next.js, Expo, Redis, Docker, Cloudflare, Railway and more." /></picture>
+</p>
+
+<br/>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-stats-dark.svg" /><img src="./assets/h-stats-light.svg" width="100%" alt="On GitHub" /></picture>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=its-easybro&background=141414&border=2C2C2C&stroke=2C2C2C&currStreakNum=F2F0EA&sideNums=F2F0EA&sideLabels=A29F99&dates=A29F99&ring=FF5A36&fire=FF5A36&currStreakLabel=FF5A36&border_radius=22" /><img src="https://streak-stats.demolab.com?user=its-easybro&background=F7F6F2&border=E4E0D8&stroke=E4E0D8&currStreakNum=121212&sideNums=121212&sideLabels=5F5C57&dates=5F5C57&ring=FF5A36&fire=FF5A36&currStreakLabel=FF5A36&border_radius=22" alt="GitHub contribution streak" /></picture>
+</p>
+
+<!-- The snake is generated by .github/workflows/serpent.yml. If it doesn't show, run that workflow once from the Actions tab. -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/its-easybro/its-easybro/output/serpent-dark.svg" /><img src="https://raw.githubusercontent.com/its-easybro/its-easybro/output/serpent.svg" width="100%" alt="A coral snake eating my contribution graph" /></picture>
+</p>
+
+<br/>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg" /><img src="./assets/contact-light.svg" width="100%" alt="Let's build something good. Open to internships, junior roles and interesting collaborations. albionhakiu@gmail.com" /></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Erik-Jashari/Sistem-per-Menaxhimin-e-Turneut-Sportiv"><img src="./assets/quest-tournament.svg" width="49%" alt="Tournament Manager: sports tournament platform. React, Express, Prisma, PostgreSQL, Socket.IO." /></a>
-  <a href="https://github.com/Erik-Jashari/School-Managment-System"><img src="./assets/quest-school.svg" width="49%" alt="School Management System: Moodle-style school portal. PHP, MySQL, JavaScript." /></a>
+  <a href="mailto:albionhakiu@gmail.com"><img src="https://img.shields.io/badge/Email-albionhakiu%40gmail.com-FF5A36?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121212" alt="Email: albionhakiu@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/albion-hakiu-4501b1357/"><img src="https://img.shields.io/badge/LinkedIn-Albion_Hakiu-FF5A36?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=121212" alt="LinkedIn: Albion Hakiu" /></a>
 </p>
-
-<p align="center"><img src="./assets/h-skills.svg" width="100%" alt="Skill Tree" /></p>
-
-<table align="center">
-  <tr>
-    <td align="center"><b>🔮 Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=js,html,css,php&theme=dark" alt="JavaScript, HTML, CSS, PHP" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🛡️ Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="React, Tailwind, Vite" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>⚔️ Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,prisma&theme=dark" alt="Node.js, Express, Prisma" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>📜 Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,redis,supabase&theme=dark" alt="PostgreSQL, MySQL, Redis, Supabase" /></td>
-  </tr>
-</table>
-
-<p align="center"><img src="./assets/h-inventory.svg" width="100%" alt="Inventory" /></p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,cloudflare,vercel,linux,obsidian&theme=dark" alt="Git, GitHub, VS Code, Postman, Cloudflare, Vercel, Linux, Obsidian" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Socket.IO-15112B?style=for-the-badge&logo=socketdotio&logoColor=E8C27A" alt="Socket.IO" />
-  <img src="https://img.shields.io/badge/Railway-15112B?style=for-the-badge&logo=railway&logoColor=E8C27A" alt="Railway" />
-  <img src="https://img.shields.io/badge/Render-15112B?style=for-the-badge&logo=render&logoColor=E8C27A" alt="Render" />
-  <img src="https://img.shields.io/badge/Sentry-15112B?style=for-the-badge&logo=sentry&logoColor=E8C27A" alt="Sentry" />
-  <img src="https://img.shields.io/badge/Resend-15112B?style=for-the-badge&logo=resend&logoColor=E8C27A" alt="Resend" />
-  <img src="https://img.shields.io/badge/Expo-15112B?style=for-the-badge&logo=expo&logoColor=E8C27A" alt="Expo" />
-  <img src="https://img.shields.io/badge/Claude_Code-15112B?style=for-the-badge&logo=claude&logoColor=E8C27A" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Syncthing-15112B?style=for-the-badge&logo=syncthing&logoColor=E8C27A" alt="Syncthing" />
-</p>
-
-<p align="center"><img src="./assets/h-records.svg" width="100%" alt="Adventure Records" /></p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=its-easybro&background=15112B&border=E8C27A&stroke=E8C27A&ring=9B8CFF&fire=E8C27A&currStreakNum=EDE6D6&sideNums=EDE6D6&currStreakLabel=E8C27A&sideLabels=A49CB8&dates=A49CB8&hide_border=false&border_radius=14" alt="GitHub streak" />
-</p>
-
-<!-- The serpent below is generated by .github/workflows/serpent.yml. Run it once from the Actions tab. -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/its-easybro/its-easybro/output/serpent-dark.svg" />
-    <img src="https://raw.githubusercontent.com/its-easybro/its-easybro/output/serpent.svg" width="100%" alt="A golden serpent devouring my contribution graph" />
-  </picture>
-</p>
-
-<p align="center"><img src="./assets/h-raven.svg" width="100%" alt="Send a Raven" /></p>
-
-<p align="center">
-  Open to internships, junior roles and interesting collaborations.<br/>
-  <a href="mailto:albionhakiu@gmail.com"><b>albionhakiu@gmail.com</b></a> · <a href="https://www.linkedin.com/in/albion-hakiu-4501b1357/"><b>LinkedIn</b></a>
-</p>
-
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
