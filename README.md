@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" /><img src="./assets/banner-light.svg" width="100%" alt="Albion Hakiu, full-stack developer. PERN stack, Software Systems Engineering student at UBT in Ferizaj, Kosovo. Open to internships and junior roles." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" /><img src="./assets/banner-light.svg" width="100%" alt="Albion Hakiu, full-stack developer. PERN stack, Software Systems Engineering student at UBT in Ferizaj, Kosovo." /></picture>
 </p>
 
 <p align="center">

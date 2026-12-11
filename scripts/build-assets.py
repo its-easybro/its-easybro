@@ -144,7 +144,7 @@ ACC = "#ff5a36"
 # ---------------------------------------------------------------- banner
 def banner():
     W, H = 1000, 440
-    s = SVG(W, H, "Albion Hakiu, full-stack developer. PERN stack, Software Systems Engineering student at UBT in Ferizaj, Kosovo. Open to internships and junior roles.")
+    s = SVG(W, H, "Albion Hakiu, full-stack developer. PERN stack, Software Systems Engineering student at UBT in Ferizaj, Kosovo.")
     s.css += [
         ".up{animation:up 1s cubic-bezier(.2,.8,.2,1)}.d2{animation-duration:1.15s}",
         "@keyframes up{from{transform:translateY(110px)}}",
@@ -158,23 +158,17 @@ def banner():
         "@keyframes dim{0%,4%{opacity:1}6%,31%{opacity:.55}33%,100%{opacity:1}}",
     ]
     s.add(f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="24" fill="var(--bg)" stroke="var(--line)"/>')
-    # status pill
-    pill = "Open to internships and junior roles"
-    pw = width(pill, "Inter", 600, 15) + 52
-    s.add(f'<rect x="48" y="44" width="{pw:.1f}" height="36" rx="18" fill="var(--card)" stroke="var(--line)"/>')
-    s.add('<circle cx="68" cy="62" r="5" fill="var(--green)"/><circle cx="68" cy="62" r="5" fill="var(--green)" class="ping"/>')
-    s.t(84, 67.5, pill, wt=600, size=15)
     # name
-    s.add('<clipPath id="c1"><rect x="40" y="96" width="560" height="104"/></clipPath><clipPath id="c2"><rect x="40" y="196" width="560" height="104"/></clipPath>')
-    s.add(f'<g clip-path="url(#c1)"><g class="up">{s.text(46, 182, "Albion", "Syne", 800, 100)}</g></g>')
-    s.add(f'<g clip-path="url(#c2)"><g class="up d2">{s.text(46, 282, "Hakiu", "Syne", 800, 100, fill="acc")}</g></g>')
+    s.add('<clipPath id="c1"><rect x="40" y="82" width="560" height="104"/></clipPath><clipPath id="c2"><rect x="40" y="182" width="560" height="104"/></clipPath>')
+    s.add(f'<g clip-path="url(#c1)"><g class="up">{s.text(46, 168, "Albion", "Syne", 800, 100)}</g></g>')
+    s.add(f'<g clip-path="url(#c2)"><g class="up d2">{s.text(46, 268, "Hakiu", "Syne", 800, 100, fill="acc")}</g></g>')
     # role with rotating phrase
     lead = "Full-stack developer building"
     lw = width(lead + " ", "Inter", 500, 21)
-    g = '<g class="fade">' + s.text(48, 336, lead, wt=500, size=21)
+    g = '<g class="fade">' + s.text(48, 322, lead, wt=500, size=21)
     for i, ph in enumerate(["APIs that scale", "interfaces people use", "apps that ship"]):
-        g += f'<g class="rot r{i+1}">' + s.text(48 + lw, 336, ph, wt=600, size=21, fill="acc") + "</g>"
-    g += s.text(48, 372, "PERN stack · Software Systems Engineering at UBT · Kosovo", size=15.5, fill="mute") + "</g>"
+        g += f'<g class="rot r{i+1}">' + s.text(48 + lw, 322, ph, wt=600, size=21, fill="acc") + "</g>"
+    g += s.text(48, 358, "PERN stack · Software Systems Engineering at UBT · Kosovo", size=15.5, fill="mute") + "</g>"
     s.add(g)
     # right: blob + windows
     bl = [blob_path(800, 215, 150, k) for k in (3, 11, 27)]
@@ -416,7 +410,7 @@ def contact():
 
 banner(); marquee(); qirapro(); skills(); contact()
 header("h-work", "Selected work", "One product I'm building from the ground up, client sites in production, and team projects from university.")
-header("h-client", "Client work", "Under the name ItsEasy Studio I build websites for local businesses, on a CMS I wrote myself.")
+header("h-client", "Client work", "")
 header("h-team", "Team projects", "University projects built in teams, with equal commits from every member.")
 header("h-skills", "Skills", "")
 header("h-stats", "On GitHub", "")
