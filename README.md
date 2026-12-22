@@ -36,13 +36,12 @@
 
 <p align="center">
   <a href="https://github.com/Erik-Jashari/Attendly"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-attendly-dark.svg" /><img src="./assets/card-attendly-light.svg" width="49%" alt="Attendly: QR attendance system for UBT. PERN stack, layered architecture." /></picture></a>
-  <a href="https://sistem-per-menaxhimin-e-turneut-sportiv-3gei-g8zrsjj9x.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tournament-dark.svg" /><img src="./assets/card-tournament-light.svg" width="49%" alt="Tournament Manager: sports tournament platform with live matches over Socket.IO. Opens the live demo." /></picture></a>
+  <a href="https://github.com/Erik-Jashari/Sistem-per-Menaxhimin-e-Turneut-Sportiv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tournament-dark.svg" /><img src="./assets/card-tournament-light.svg" width="49%" alt="Tournament Manager: sports tournament platform with live matches over Socket.IO." /></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/Erik-Jashari/School-Managment-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-school-dark.svg" /><img src="./assets/card-school-light.svg" width="49%" alt="School Management: Moodle-style school portal in PHP and MySQL." /></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-beyond-dark.svg" /><img src="./assets/card-beyond-light.svg" width="49%" alt="Beyond code: 3D kitchen renders in Blender for real customers, and fiction writing." /></picture>
 </p>
-<p align="center"><sub>Tournament Manager: <a href="https://sistem-per-menaxhimin-e-turneut-sportiv-3gei-g8zrsjj9x.vercel.app">live demo</a> · <a href="https://github.com/Erik-Jashari/Sistem-per-Menaxhimin-e-Turneut-Sportiv">repository</a></sub></p>
 
 <br/>
 
